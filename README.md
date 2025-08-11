@@ -1,2 +1,2 @@
-# deploy-mcp-server-in-3-mins
+# Deploy an MCP Server in 3 mins
 
